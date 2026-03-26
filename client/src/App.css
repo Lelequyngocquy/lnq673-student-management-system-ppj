@@ -1,0 +1,18 @@
+.App {
+  text-align: center;
+}
+
+.nav-link{
+  margin-left: 2px;
+  margin-right: 2px;
+
+}
+.nav-link:hover {
+  color: #ffffff;  /* Màu chữ  khi hover */
+  transition: color 0.3s ease;  /* Hiệu ứng chuyển đổi màu mượt mà */
+  background-color: rgb(106, 50, 95);
+
+}
+.navbar-brand:hover{
+  color: rgb(95, 28, 84);
+}
