@@ -50,8 +50,8 @@ Follow these instructions to get a copy of the project up and running on your lo
 Clone the repository
 
 ```bash
-git clone https://github.com/Lelequyngocquy/lnq673-music-streaming-platform-ppj.git
-cd lnq673-music-streaming-platform-ppj
+git clone https://github.com/Lelequyngocquy/lnq673-student-management-system-ppj
+cd lnq673-student-management-system-ppj
 ```
 
 ### Prerequisites
